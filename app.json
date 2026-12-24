@@ -1,0 +1,16 @@
+{
+  "package_id": "nyc.masto.glasstodon",
+  "edition": "202601",
+  "name": "Glasstodon",
+  "version": "0.1.0",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Reads your home timeline from your Mastodon server, and sends your favourites and boosts to it.",
+      "whitelist": ["https://masto.nyc"]
+    }
+  ],
+  "supported_languages": ["en"]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Glasstodon</title>
+    <style>
+      :root { color-scheme: light dark; font: 16px/1.5 system-ui, sans-serif; }
+      body { max-width: 32rem; margin: 0 auto; padding: 1rem; }
+      input, button { font: inherit; box-sizing: border-box; width: 100%; padding: .6rem; margin: .25rem 0 1rem; }
+    </style>
+  </head>
+  <body>
+    <h1>Glasstodon</h1>
+    <p id="message" role="status">Open this page in the Even Realities app.</p>
+
+    <div id="signed-out" hidden>
+      <button id="start">1. Get a sign-in link</button>
+      <div id="link-box" hidden>
+        <label for="link">2. Open this link in your browser and approve access</label>
+        <input id="link" readonly />
+        <a id="open" target="_blank" rel="noopener">Try opening it from here</a>
+      </div>
+      <form id="code-form">
+        <label for="code">3. Paste the code you were given</label>
+        <input id="code" autocomplete="off" autocapitalize="none" spellcheck="false" required />
+        <button>Sign in</button>
+      </form>
+    </div>
+
+    <div id="signed-in" hidden>
+      <h2>On the glasses</h2>
+      <ul>
+        <li>Swipe down: next post, loading older ones at the end</li>
+        <li>Swipe up: previous post, or refresh from the first one</li>
+        <li>Press: show a post behind a content warning, otherwise skip to the next post</li>
+        <li>Tap, then long press: menu with Favourite, Boost and Refresh</li>
+        <li>Double press: exit</li>
+      </ul>
+      <button id="sign-out">Sign out</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

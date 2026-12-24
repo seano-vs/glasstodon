@@ -1,0 +1,25 @@
+{
+  "name": "glasstodon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --port 5173 --strictPort",
+    "simulate": "evenhub-simulator http://localhost:5173",
+    "test": "node --test",
+    "build": "tsc && vite build",
+    "pack": "npm run build && evenhub pack app.json dist --sdk-ver 0.0.16 -o glasstodon.ehpk"
+  },
+  "dependencies": {
+    "@evenrealities/even_hub_sdk": "^0.0.16"
+  },
+  "devDependencies": {
+    "@evenrealities/evenhub-cli": "^0.3.2",
+    "@evenrealities/evenhub-simulator": "^0.9.5",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.12",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
